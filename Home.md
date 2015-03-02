@@ -1,8 +1,19 @@
 Welcome to the StructuralInspectionPlanner wiki!
 
-This toolbox implements the algorithm described in our ICRA 2015 paper contribution: 
+This toolbox implements the algorithm described in our ICRA 2015 paper contribution [1]
 
-* A. Bircher, K. Alexis, M. Burri, P. Oettershagen, S. Omari, T. Mantel and R. Siegwart, “Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,” in Robotics and Automation (ICRA), 2014 IEEE International Conference on, May 2015, (accepted).
+The algorithms iteraitvely samples viewpoints for every triangle of a mesh representing the structure and in a second step connects them by finding the best tour. In every iteration, the viewpoints are chosen such that the connections to the neighbouring viewpoints on the tour are minimized.
+The viewpoint sampling is formulated as a quadratic programming problem as described in [1] and solved with a fast solver [2]. The traveling salesman problem (finding the best tour) is solved using the Lin-Kernighan heuristic. Specifically, use is made of the implementation described in [3]. Local planning is achieved by means of the RRT* planner using the original implementation described in [4].
+
+References:
+---------------------------
+1. A. Bircher, K. Alexis, M. Burri, P. Oettershagen, S. Omari, T. Mantel and R. Siegwart, “Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,” in Robotics and Automation (ICRA), 2014 IEEE International Conference on, May 2015, (accepted).
+
+This toolbox also relies on the contributions described in the following papers:
+
+2. K. Helsguan, "An effective implementation of the lin-kernighan traveling salesman heuristic", European Journal of Operational Research, vol. 126, no. 1, pp. 106-130, 2000.
+3. H.J. Ferreau and A. Potschka and C. Kirches, "qpOASES"
+4. S. Karaman and E. Frazzoli, "Sampling-based algorithms for optimal motion planning", International Journal of Robotics Research", vol. 30, no. 7, pp. 846-894, 2011
 
 If you use this software in a scientific publication, please cite the following paper:
 ```
