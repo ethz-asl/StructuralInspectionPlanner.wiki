@@ -9,6 +9,15 @@ Two types of vehicles are supported: Rotorcraft and fixed-wing systems. For both
 
 In order to find high quality paths, specific properties are required for meshes used to represent the structures to be inspected. Size and shape of the triangles must be such, that it can be inspected from a single pose, without too strict constraints on the choice. Namely, small size and similar lengths of their sides favour flexibility of choice for the viewpoints.
 
+Contents:
+---------------------------
+
+* Installation Instructions
+* Interface
+* Parameters
+* Error Description
+* Visualization
+
 References:
 ---------------------------
 1. A. Bircher, K. Alexis, M. Burri, P. Oettershagen, S. Omari, T. Mantel and R. Siegwart, “Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,” in Robotics and Automation (ICRA), 2014 IEEE International Conference on, May 2015, (accepted).
