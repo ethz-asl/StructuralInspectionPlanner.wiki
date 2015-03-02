@@ -1,1 +1,13 @@
-Parameters here
+To chose the used model (rotorcraft or fixed-wing) make the corresponding definition in the file “plan.hpp” that can be found in the package koptplanner in the folder include/koptplanner/
+
+For the rotorcraft model:
+```
+#define USE_ROTORCRAFT_MODEL
+```
+
+And for the fixed-wing model
+```
+#define USE_FIXEDWING_MODEL
+```
+
+Below, available parameters are listed. For both systems fixed-wing and rotorcraft, default values are given if applicable. The parameters have to be loaded before the call to the service. A sample parameter file is given as “koptplanner/koptParam.yaml”.
