@@ -61,4 +61,4 @@ To avoid collision, a minimal distance to obstacles is enforced when chosing vie
 
 | Parameter | Rotorcraft | Fixed-wing | Optional | Description                                    |
 |-----------|------------|------------|----------|------------------------------------------------|
-|           | 2.0        | Rmin       | Yes      | Minimal distance for viewpoints to an obstacle |
+|    scenario/security_distance       | 2.0        | Rmin       | Yes      | Minimal distance for viewpoints to an obstacle |
