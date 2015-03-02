@@ -50,4 +50,4 @@ Loading the point-clouds provided here is a meaningful way to assess the quality
 
 For the case of the fixed-wing UAV inspection using the Sony HDR-AS100VW nadir-looking camera, google tiles are provided that can be loaded using Google Earth. Run the software and then use the File>Open functionality to load the “Marche_en_Famenne_AtlantikSolar_SonyHDRAS100VW_Google.kml” file. Note that close to the edges, accuracy is lost due to lack of information. Below an example with the google tiles loaded and an inspection path plotted on-top.
 
-![](For the case of the fixed-wing UAV inspection using the Sony HDR-AS100VW nadir-looking camera, google tiles are provided that can be loaded using Google Earth. Run the software and then use the File>Open functionality to load the “Marche_en_Famenne_AtlantikSolar_SonyHDRAS100VW_Google.kml” file. Note that close to the edges, accuracy is lost due to lack of information. Below an example with the google tiles loaded and an inspection path plotted on-top.)
+![](http://projects.asl.ethz.ch/datasets/lib/exe/fetch.php?w=300&media=koptinspection:example_orthophoto_inspection.jpg)
