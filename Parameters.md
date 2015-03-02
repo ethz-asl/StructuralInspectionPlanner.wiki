@@ -55,3 +55,10 @@ This part contains parameters for the algorithm. Namely, vp_tol gives a toleranc
 | algorithm/const_C                     | -          | 1e12       | Yes      | Weight factor for the slack variable constraining the minimal distance to neighbours  |
 | algorithm/const_D                     | 1.0        | 3000       | Yes      | Weight factor for the squared distance to the viewpoint in the previous iteration     |
 | algorithm/lazy_obstacle_check         | false      | false      | Yes      |                                                                                       |
+
+# Scenario Parameters
+To avoid collision, a minimal distance to obstacles is enforced when chosing viewpoints. To account for the dynamics of fixed-wing systems, this distance should at least be chosen equal to the minimal turn radius.
+
+| Parameter | Rotorcraft | Fixed-wing | Optional | Description                                    |
+|-----------|------------|------------|----------|------------------------------------------------|
+|           | 2.0        | Rmin       | Yes      | Minimal distance for viewpoints to an obstacle |
