@@ -5,6 +5,10 @@ This toolbox implements the algorithm described in our ICRA 2015 paper contribut
 The algorithms iteraitvely samples viewpoints for every triangle of a mesh representing the structure and in a second step connects them by finding the best tour. In every iteration, the viewpoints are chosen such that the connections to the neighbouring viewpoints on the tour are minimized.
 The viewpoint sampling is formulated as a quadratic programming problem as described in [1] and solved with a fast solver [2]. The traveling salesman problem (finding the best tour) is solved using the Lin-Kernighan heuristic. Specifically, use is made of the implementation described in [3]. Local planning is achieved by means of the RRT* planner using the original implementation described in [4].
 
+Two types of vehicles are supported: Rotorcraft and fixed-wing systems. For both, simplified models are employed. Conservative parameter choices allow the real system to track the computed path.
+
+In order to find high quality paths, specific properties are required for meshes used to represent the structures to be inspected. Size and shape of the triangles must be such, that it can be inspected from a single pose, without too strict constraints on the choice. Namely, small size and similar lengths of their sides favour flexibility of choice for the viewpoints.
+
 References:
 ---------------------------
 1. A. Bircher, K. Alexis, M. Burri, P. Oettershagen, S. Omari, T. Mantel and R. Siegwart, “Structural inspection path planning via iterative viewpoint resampling with application to aerial robotics,” in Robotics and Automation (ICRA), 2014 IEEE International Conference on, May 2015, (accepted).
