@@ -12,7 +12,7 @@ In order to find high quality paths, specific properties are required for meshes
 Contents:
 ---------------------------
 
-* Installation Instructions
+* [Installation Instructions](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Installation-Instructions)
 * Interface
 * Parameters
 * Error Description
