@@ -80,3 +80,5 @@ The output should look similar to this:
 [ INFO] [1424861269.256296485]: Viewpoint samplin time consumption:   12972 ms
 [ INFO] [1424861269.256395659]: sending back response
 ```
+
+The output indicates the progress of the algorithm, both in terms of iterations, as well as the current best tour cost. To visualize the planning process in rviz, refer to the Visualization section of this manual.
