@@ -75,8 +75,8 @@ The output should look similar to this:
 [ INFO] [1424861269.166251372]: New tour cost = 24283.03
 [ INFO] [1424861269.255795094]: Calculation time was:                 29564 ms
 [ INFO] [1424861269.256008179]: LKH time consumption:                 8326 ms
-[ INFO] [1424861269.256114059]: Initial RRT* time consumption:             7 ms
-[ INFO] [1424861269.256196192]: Distance evaluation time:                            6528 ms
-[ INFO] [1424861269.256296485]: Viewpoint samplin time consumption:     12972 ms
+[ INFO] [1424861269.256114059]: Initial RRT* time consumption:        7 ms
+[ INFO] [1424861269.256196192]: Distance evaluation time:             6528 ms
+[ INFO] [1424861269.256296485]: Viewpoint samplin time consumption:   12972 ms
 [ INFO] [1424861269.256395659]: sending back response
 ```
