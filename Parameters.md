@@ -19,6 +19,8 @@ invoked at the catkin workspace.
 # Sensor Parameters
 The sensor is modeled as a camera with a rectangular field of view. The parameters of that model are the angular opening of the field of view in horizontal and vertical direction, as well as the pitch angle of the centre of the field of view.
 
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/FoV.png "Field of view (FoV)")
+
 | Parameter         | Rotorcraft | Fixed-wing | Optional | Description                       |
 |-------------------|------------|------------|----------|-----------------------------------|
 | camera/horizontal | -          | -          | No       | Horizontal angle of field of view |
@@ -28,7 +30,7 @@ The sensor is modeled as a camera with a rectangular field of view. The paramete
 # Rotorcraft Parameters
 Dynamical constraints on the motion of the rotorcraft are imposed as a maximum translational speed, as well as a turnrate limit.
 
-<img src="https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/rSpeed.png" alt="Drawing" style="width: 10px;"/>
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/rSpeed.png "Rotorcraft parameters")
 
 | Parameter                  | Rotorcraft | Fixed-wing | Optional | Description                |
 |----------------------------|------------|------------|----------|----------------------------|
@@ -37,6 +39,8 @@ Dynamical constraints on the motion of the rotorcraft are imposed as a maximum t
 
 # Fixed-wing Parameters
 The fixed-wing model moves with a constant flight speed, either straight or in a left or right turn with a constant radius. It climbes or sinks with up to a maximum rate, adding loitering circles to the end of the path to overcome steeper connections.
+
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/fSpeed.png "Fixed-wing parameters")
 
 | Parameter                  | Rotorcraft | Fixed-wing | Optional | Description                 |
 |----------------------------|------------|------------|----------|-----------------------------|
