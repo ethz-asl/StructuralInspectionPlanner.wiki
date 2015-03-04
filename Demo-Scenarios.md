@@ -1,9 +1,8 @@
 Two demo scenarios are provided in order to familiarize with the algorithm.
 
-Hoa Hakanaia
-============
-
-To run the first demo, make sure you set up rviz correctly and type the following two commands in your shell:
+#Hoa Hakanaia
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/HoaHakanaia.png "Hoa Hakanaia")
+A downsampled mesh of the hoa hakanaia statue is used to plan an inspection path for the original object. To run the first demo, make sure you set up rviz correctly and type the following two commands in your shell:
 
 ```sh
 roslaunch koptplanner hoaHakanaia.launch
