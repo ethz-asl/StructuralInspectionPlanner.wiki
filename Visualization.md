@@ -1,5 +1,9 @@
-# Visplaying the planning process in rviz
-During planning the current best path and viewpoints are outputted to rviz (run: rosrun rviz rviz). The necessary displays are:
+# Displaying the planning process in rviz
+During planning the current best path and viewpoints are outputted to rviz. To run rviz type
+```sh
+rosrun rviz rviz
+```
+in a shell. Add the necessary displays:
 
 * ‘Path’ on topic ‘visualization_marker’
 * ‘Marker’ on topic ‘viewpoint_marker’
