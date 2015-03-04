@@ -13,7 +13,7 @@ The package is configured as a ROS service. To call the service use the class ko
   * geometry_msgs/Pose[] obstaclesPoses
   * shape_msgs/SolidPrimitive[] obstacles
   * int32[] obstacleIntransparancy
-* Inspection parameters
+* Inspection parameters minimal and maximal inspection distance, as well as minimal incidence angle
   * float64 incidenceAngle
   * float64 minDist
   * float64 maxDist
