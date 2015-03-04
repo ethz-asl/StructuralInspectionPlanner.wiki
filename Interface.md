@@ -24,5 +24,5 @@ The service returns the computed path:
 * Inspection path and its cost
   * nav_msgs/Path inspectionPath
   * float64 cost
-* Error code: Corresponding to the errors described in “koptplanner/plan.hpp”
+* Error code: Corresponding to the errors described in “koptplanner/include/koptplanner/plan.hpp”
   * int8 errorCode
