@@ -28,7 +28,7 @@ The sensor is modeled as a camera with a rectangular field of view. The paramete
 # Rotorcraft Parameters
 Dynamical constraints on the motion of the rotorcraft are imposed as a maximum translational speed, as well as a turnrate limit.
 
-![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/rSpeed.png "Rotorcraft parameters")
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/rSpeed.png "Rotorcraft parameters" =100x)
 
 | Parameter                  | Rotorcraft | Fixed-wing | Optional | Description                |
 |----------------------------|------------|------------|----------|----------------------------|
