@@ -51,14 +51,14 @@ This part contains parameters for the algorithm. Namely, vp_tol gives a toleranc
 | algorithm/rrt_scope                   | 25.0       | 500.0      | Yes      | Size of RRT*-space (default value problem dependent)                                  |
 | algorithm/rrt_it                      | 50         | 100        | Yes      | Iterations of RRT* planner if no connection could be established                      |
 | algorithm/rrt_it_init                 | 0          | 0          | Yes      | Initial RRT* planner iterations                                                       |
-| algorithm/max_obstacle_depth          | 3          | 3          | Yes      | Depth of recursive obstacle avoidance search (large depths slow the algorithm down)   |
-| algorithm/discretization_step         | 0.1        | 10.0       | Yes      | Collision check intervall in m (default value problem dependent)                      |
-| algorithm/angular_ discretization_step| 0.2        | 0.2        | Yes      | Discretization for exhaustive grid search of orientation in rad                       |
+| algorithm/ max_obstacle_depth         | 3          | 3          | Yes      | Depth of recursive obstacle avoidance search (large depths slow the algorithm down)   |
+| algorithm/ discretization_step        | 0.1        | 10.0       | Yes      | Collision check intervall in m (default value problem dependent)                      |
+| algorithm/ angular_discretization_step| 0.2        | 0.2        | Yes      | Discretization for exhaustive grid search of orientation in rad                       |
 | algorithm/const_A                     | -          | 1000.0     | Yes      | Additional weight factor for height differences. Scaling with A’ = A/maxClimbSinkRate |
 | algorithm/const_B                     | -          | 3.0        | Yes      | Weight factor for the squared distance to neighbour viewpoints                        |
 | algorithm/const_C                     | -          | 1e12       | Yes      | Weight factor for the slack variable constraining the minimal distance to neighbours  |
 | algorithm/const_D                     | 1.0        | 3000       | Yes      | Weight factor for the squared distance to the viewpoint in the previous iteration     |
-| algorithm/lazy_obstacle_check         | false      | false      | Yes      |                                                                                       |
+| algorithm/ lazy_obstacle_check        | false      | false      | Yes      |                                                                                       |
 
 # Scenario Parameters
 To avoid collision, a minimal distance to obstacles is enforced when chosing viewpoints. To account for the dynamics of fixed-wing systems, this distance should at least be chosen equal to the minimal turn radius.
