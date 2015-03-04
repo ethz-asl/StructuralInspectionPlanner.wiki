@@ -19,10 +19,10 @@ After some seconds of execution, rviz should look similar to this:
 The second demo scenario is the Big Ben tower. Also for this object a downsampled mesh is used for planning. To run the demo, execute
 
 ```sh
-roslaunch koptplanner hoaHakanaia.launch
+roslaunch koptplanner bigBen.launch
 ```
 ```sh
-rosrun request hoaHakanaia
+rosrun request bigBen
 ```
 in your shell. The planning result should be similar to this:
 ![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/BigBenRviz.png "Big Ben in rviz")
