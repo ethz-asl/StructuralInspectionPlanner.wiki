@@ -53,7 +53,7 @@ This part contains parameters for the algorithm. Namely, vp_tol gives a toleranc
 | algorithm/rrt_it_init                 | 0          | 0          | Yes      | Initial RRT* planner iterations                                                       |
 | algorithm/ max_obstacle_depth         | 3          | 3          | Yes      | Depth of recursive obstacle avoidance search (large depths slow the algorithm down)   |
 | algorithm/ discretization_step        | 0.1        | 10.0       | Yes      | Collision check intervall in m (default value problem dependent)                      |
-| algorithm/ angular_ discretization_step| 0.2        | 0.2        | Yes      | Discretization for exhaustive grid search of orientation in rad                       |
+| algorithm/ angular_discretization_step| 0.2        | 0.2        | Yes      | Discretization for exhaustive grid search of orientation in rad                       |
 | algorithm/const_A                     | -          | 1000.0     | Yes      | Additional weight factor for height differences. Scaling with A’ = A/maxClimbSinkRate |
 | algorithm/const_B                     | -          | 3.0        | Yes      | Weight factor for the squared distance to neighbour viewpoints                        |
 | algorithm/const_C                     | -          | 1e12       | Yes      | Weight factor for the slack variable constraining the minimal distance to neighbours  |
