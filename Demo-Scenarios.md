@@ -12,5 +12,19 @@ roslaunch koptplanner hoaHakanaia.launch
 rosrun request hoaHakanaia
 ```
 
-During some seconds of execution, rviz should look similar to this:
+After some seconds of execution, rviz should look similar to this:
 ![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/HoaHakanaiaRviz.png "Hoa Hakanaia in rviz")
+
+Big Ben
+=======
+
+The second demo scenario is the Big Ben tower. To run this demo execute
+
+```sh
+roslaunch koptplanner hoaHakanaia.launch
+```
+```sh
+rosrun request hoaHakanaia
+```
+in your shell. The planning result should be similar to this:
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/BigBenRviz.png "Big Ben in rviz")
