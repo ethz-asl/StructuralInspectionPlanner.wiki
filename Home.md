@@ -15,10 +15,11 @@ Contents:
 ---------------------------
 
 * [Installation Instructions](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Installation-Instructions)
+* [Visualization](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Visualization)
+* [Demo Scenarios](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Demo-Scenarios)
 * [Interface](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Interface)
 * [Parameters](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Parameters)
 * [Error Description](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Error-Description)
-* [Visualization](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Visualization)
 * [Example Results](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Example-Results)
 
 References:
