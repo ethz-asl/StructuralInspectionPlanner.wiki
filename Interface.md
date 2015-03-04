@@ -21,7 +21,7 @@ The package is configured as a ROS service. To call the service use the class ko
   * float64 minDist
   * float64 maxDist
 
-![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/distIncidence.png "Minimal & maximal distance and incidence angle")
+  ![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/distIncidence.png "Minimal & maximal distance and incidence angle")
 
 * Number of planner iterations
   * int16 numIterations
