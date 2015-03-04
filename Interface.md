@@ -1,4 +1,4 @@
-The package is configured as a ROS service. To call the service use the class koptplanner::inspection defined in “koptplanner/inspection.h”. The object takes the following elements:
+The package is configured as a ROS service. To call the service use the class koptplanner::inspection defined in “koptplanner/include/koptplanner/inspection.h”. The object takes the following elements:
 
 * Header
   * std_msgs/Header header
