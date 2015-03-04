@@ -5,8 +5,6 @@ The package is configured as a ROS service. To call the service use the class ko
 * Operation space: Center and size as arrays (only cuboidical spaces)
   * float64[] spaceCenter
   * float64[] spaceSize
-
-![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/boundingBox.eps "Bounding box")
 * Required poses: An array of poses specifies the start pose, any number of other required poses and optionally a final pose. A start pose is required and if more than one pose is specified, the last will be the final pose.
   * geometry_msgs/Pose[] requiredPoses
 * Mesh: The Mesh is stored as an array of polygons, one for each triangle. The polygons contain three points, specifying the three corners of the triangle ordered in a positive sense around the normal.
@@ -19,8 +17,6 @@ The package is configured as a ROS service. To call the service use the class ko
   * float64 incidenceAngle
   * float64 minDist
   * float64 maxDist
-
-![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/tree/master/koptplanner/doc/distIncidence.eps "Min and max distance and incidence angles")
 * Number of planner iterations
   * int16 numIterations
 
