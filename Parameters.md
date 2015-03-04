@@ -14,6 +14,7 @@ Below, available parameters are listed. For both systems fixed-wing and rotorcra
 ```sh
 catkin_make
 ```
+invoked at the catkin workspace.
 
 # Sensor Parameters
 The sensor is modeled as a camera with a rectangular field of view. The parameters of that model are the angular opening of the field of view in horizontal and vertical direction, as well as the pitch angle of the centre of the field of view.
@@ -30,7 +31,7 @@ Dynamical constraints on the motion of the rotorcraft are imposed as a maximum t
 | Parameter                  | Rotorcraft | Fixed-wing | Optional | Description                |
 |----------------------------|------------|------------|----------|----------------------------|
 | rotorcraft/maxSpeed        | 0.25       | NA         | No       | Translational speed in m/s |
-| rotorcraft/maxAngularSpeed | 0.5        | NA         | No       | Rotational speed in rad/s  |
+| rotorcraft/maxAngularSpeed | 0.5        | NA         | No       | Maximal yaw rate in rad/s  |
 
 # Fixed-wing Parameters
 The fixed-wing model moves with a constant flight speed, either straight or in a left or right turn with a constant radius. It climbes or sinks with up to a maximum rate, adding loitering circles to the end of the path to overcome steeper connections.
@@ -42,7 +43,7 @@ The fixed-wing model moves with a constant flight speed, either straight or in a
 | fixedwing/maxClimbSinkRate | NA         | 0.1        | No       | Maximal climb and sink rate |
 
 # Algorithm Parameters
-This part contains parameters for the algorithm. Namely, vp_tol gives a tolerance on the Euclidean distance deviation of the viewpoint to the previous to recalculate the RRT* tree. If the tolerance is not exceeded, the old viewpoint is used along with its tree. The size of the bounding box of said RRT* trees is defined as rrt_scope in all directions, centred at the root. Every time an attempted connection fails, rrt_it iterations are performed, before another attempt is made. rrt_it_init gives the number of apriori iterations. The space around obstacles is searched individually on all sides for good viewpoints. This recursive search allows a maximum of max_obstacles_depth obstacles encountered. If lazy_obstacle_check, also lazy connection (whose distance is bigger than rrt_scope) are checked for obstacles. Collision checks of connections are performed using a discretization with step size discretization_step. Additional parameters allow tuning of the viewpoint sampling.
+This part contains parameters for the algorithm. Namely, vp_tol gives a tolerance on the Euclidean distance deviation of the viewpoint to the one sampled in the previous iteration. If the deviation does not exceed vp_tol, the old viewpoint is maintained along with its RRT* tree. The size of the bounding box of said RRT* trees is defined as rrt_scope in all directions, centred at the root. Every time an attempted connection fails, rrt_it iterations are performed, before another attempt is made. rrt_it_init gives the number of apriori iterations. The space around obstacles is searched individually on all sides for good viewpoints. This recursive search allows a maximum of max_obstacles_depth obstacles encountered. If lazy_obstacle_check, also lazy connection (whose distance is bigger than rrt_scope) are checked for obstacles. Collision checks of connections are performed using a discretization with step size discretization_step. Additional parameters allow tuning of the viewpoint sampling.
 
 | Parameter                             | Rotorcraft | Fixed-wing | Optional | Description                                                                           |
 |---------------------------------------|------------|------------|----------|---------------------------------------------------------------------------------------|
