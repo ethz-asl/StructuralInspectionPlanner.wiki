@@ -16,7 +16,7 @@ After some seconds of execution, rviz should look similar to this:
 
 #Big Ben
 ![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/BigBen.png "Big Ben")
-The second demo scenario is the Big Ben tower. To run this demo, execute
+The second demo scenario is the Big Ben tower. Also for this object a downsampled mesh is used for planning. To run the demo, execute
 
 ```sh
 roslaunch koptplanner hoaHakanaia.launch
