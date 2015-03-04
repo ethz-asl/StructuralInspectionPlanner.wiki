@@ -1,5 +1,7 @@
 Welcome to the StructuralInspectionPlanner wiki!
 
+Beta version
+
 This toolbox implements the algorithm described in our ICRA 2015 paper contribution [1]
 
 The algorithms iteraitvely samples viewpoints for every triangle of a mesh representing the structure and in a second step connects them by finding the best tour. In every iteration, the viewpoints are chosen such that the connections to the neighbouring viewpoints on the tour are minimized.
