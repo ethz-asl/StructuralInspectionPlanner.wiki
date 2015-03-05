@@ -2,7 +2,7 @@ The package is configured as a ROS service. To call the service use the class ko
 
 * Header
   * std_msgs/Header header
-* Operation space: Center and size as arrays (only cuboidical spaces)
+* Operation space: Center coordinates [x, y, z] and according size [xSize, ySize, zSize] as arrays (only cuboidical spaces)
   * float64[] spaceCenter
   * float64[] spaceSize
 
