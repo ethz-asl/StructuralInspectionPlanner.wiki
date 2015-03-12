@@ -1,6 +1,6 @@
 The following code defines the inspection path planning problem to be solved by the Structural Inspection Planner.
 
-´´´ sh
+``` cpp
 #include <ros/ros.h>
 #include "koptplanner/inspection.h"
 #include "shape_msgs/SolidPrimitive.h"
@@ -291,5 +291,5 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
   ROS_INFO("Mesh area is bounded by: [%2.2f,%2.2f]x[%2.2f,%2.2f]x[%2.2f,%2.2f]", minX,maxX,minY,maxY,minZ,maxZ);
   return mesh;
 }
-´´´
+```
 
