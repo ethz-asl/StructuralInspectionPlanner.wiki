@@ -405,9 +405,6 @@ Call the SIP service with the prepared datastructure srv.
     ROS_ERROR("Failed to call service planner");
     return 1;
   }
-
-  return 0;
-}
 ```
 Use the following function to read a non-binary .stl mesh-file.
 ``` cpp
