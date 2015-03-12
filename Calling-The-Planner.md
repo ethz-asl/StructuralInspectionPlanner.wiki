@@ -1,4 +1,4 @@
-The following code defines the inspection path planning problem to be solved by the Structural Inspection Planner (SIP).
+The following code defines the inspection path planning problem to be solved by the Structural Inspection Planner (SIP). For a description of each block see below.
 
 ``` cpp
 #include <ros/ros.h>
