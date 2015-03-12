@@ -261,9 +261,11 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
 Set up publisher for obstacles and mesh visualization. The service client is used to call the SIP.
 ``` cpp
   ros::NodeHandle n;
-  ros::Publisher obstacle_pub = n.advertise<visualization_msgs::Marker>("scenario", 1);
+  ros::Publisher obstacle_pub = n.advertise<visualization_msgs::Marker>
+    ("scenario", 1);
   ros::Publisher stl_pub = n.advertise<nav_msgs::Path>("stl_mesh", 1);
-  ros::ServiceClient client = n.serviceClient<koptplanner::inspection>("inspectionPath");
+  ros::ServiceClient client = n.serviceClient<koptplanner::inspection>
+    ("inspectionPath");
 ```
 Delay publishing of display elements to avoid buffer overflow.
 ``` cpp
@@ -319,8 +321,10 @@ Four inspection planning parameters have to be chosen at this point, correspondi
 ```
 Read the mesh and publish it to rviz for visualization.
 ``` cpp
-  std::vector<nav_msgs::Path> * mesh = readSTLfile(ros::package::getPath("request")+"/meshes/regularPlanes/rPlane.stl");
-  for(std::vector<nav_msgs::Path>::iterator it = mesh->begin(); it != mesh->end() && ros::ok(); it++)
+  std::vector<nav_msgs::Path> * mesh = readSTLfile(ros::package::getPath(
+    "request")+"/meshes/regularPlanes/rPlane.stl");
+  for(std::vector<nav_msgs::Path>::iterator it = mesh->begin();
+      it != mesh->end() && ros::ok(); it++)
   {
     stl_pub.publish(*it);
     geometry_msgs::Polygon p;
@@ -425,7 +429,7 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
   f.getline(line, MaxLine);
   if(0 != strcmp(strtok(line, " "), "solid"))
   {
-    ROS_ERROR("Invalid mesh file! Make sure the file is given in ascii-format.");
+    ROS_ERROR("Invalid mesh file! Give in ascii-format.");
     ros::shutdown();
   }
   assert(line = (char *) realloc(line, MaxLine));
@@ -442,11 +446,16 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
         q++;
       if(line[q] == 'v')
       {
-        const double yawTrafo = 0.0;      // used to rotate the mesh before processing
-        const double scaleFactor = 1.0;   // used to scale the mesh before processing
-        const double offsetX = 0.0;       // used to offset the mesh before processing
-        const double offsetY = 0.0;       // used to offset the mesh before processing
-        const double offsetZ = 0.0;       // used to offset the mesh before processing
+        // used to rotate the mesh before processing
+        const double yawTrafo = 0.0;
+        // used to scale the mesh before processing
+        const double scaleFactor = 1.0;
+        // used to offset the mesh before processing
+        const double offsetX = 0.0;
+        // used to offset the mesh before processing
+        const double offsetY = 0.0;
+        // used to offset the mesh before processing
+        const double offsetZ = 0.0;
 
         geometry_msgs::PoseStamped vert;
         char* v = strtok(line+q," ");
