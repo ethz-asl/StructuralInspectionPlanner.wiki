@@ -19,6 +19,7 @@ Contents:
 * [Demo Scenarios](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Demo-Scenarios)
 * [Interface](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Interface)
 * [Parameters](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Parameters)
+* [Writing a Client](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Writing-a-Client)
 * [Error Description](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Error-Description)
 * [Example Results](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Example-Results)
 
