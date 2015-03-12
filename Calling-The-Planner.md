@@ -1,6 +1,6 @@
 The following code defines the inspection path planning problem to be solved by the Structural Inspection Planner.
 
-´´´cpp
+´´´ cpp
 #include <ros/ros.h>
 #include "koptplanner/inspection.h"
 #include "shape_msgs/SolidPrimitive.h"
