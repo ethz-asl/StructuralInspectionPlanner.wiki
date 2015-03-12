@@ -42,6 +42,7 @@ int main(int argc, char **argv)
   srv.request.spaceCenter.push_back(1375.0/2.0);
   srv.request.spaceCenter.push_back(2165.0/2.0);
   srv.request.spaceCenter.push_back(200.0);
+
   geometry_msgs::Pose reqPose;
 
   /* starting pose (comment the push_back if no explicit starting pose is desired) */
@@ -74,7 +75,6 @@ int main(int argc, char **argv)
 
   /* read STL file and publish to rviz */
   std::vector<nav_msgs::Path> * mesh = readSTLfile(ros::package::getPath("request")+"/meshes/regularPlanes/rPlane.stl");
-  ROS_INFO("mesh size = %i", (int)mesh->size());
   for(std::vector<nav_msgs::Path>::iterator it = mesh->begin(); it != mesh->end() && ros::ok(); it++)
   {
     stl_pub.publish(*it);
@@ -97,7 +97,6 @@ int main(int argc, char **argv)
   }
 
   /* define obstacle regions as cuboids that are coordinate system aligned */
-  /*
   shape_msgs::SolidPrimitive body;
   body.type = shape_msgs::SolidPrimitive::BOX;
   body.dimensions.push_back(40.0);
@@ -144,51 +143,10 @@ int main(int argc, char **argv)
   marker.lifetime = ros::Duration();
   obstacle_pub.publish(marker);
   r.sleep();
-  */
 
-  if (client.call(srv))
+  if (client.call(
   {
-    /* writing results of scenario to m-file. use supplied script to visualize */
-    std::fstream pathPublication;
-    std::string pkgPath = ros::package::getPath("request");
-    pathPublication.open((pkgPath+"/visualization/inspectionScenario.m").c_str(), std::ios::out);
-    if(!pathPublication.is_open())
-    {
-      ROS_ERROR("Could not open 'inspectionScenario.m'! Inspection path is not written to file");
-      return 1;
-    }
-    pathPublication << "inspectionPath = [";
-    for(std::vector<geometry_msgs::PoseStamped>::iterator it = srv.response.inspectionPath.poses.begin(); it != srv.response.inspectionPath.poses.end(); it++)
-    {
-      tf::Pose pose;
-      tf::poseMsgToTF(it->pose, pose);
-      double yaw_angle = tf::getYaw(pose.getRotation());
-      pathPublication << it->pose.position.x << ", " << it->pose.position.y << ", " << it->pose.position.z << ", 0, 0, " << yaw_angle << ";\n";
-    }
-    pathPublication << "];\n";
-    pathPublication << "inspectionCost = " << srv.response.cost << ";\n";
-    pathPublication << "numObstacles = " << std::min(srv.request.obstacles.size(),srv.request.obstaclesPoses.size()) << ";\n";
-    for(int i = 0; i<std::min(srv.request.obstacles.size(),srv.request.obstaclesPoses.size()); i++)
-    {
-      pathPublication << "obstacle{" << i+1 << "} = [" << srv.request.obstacles[i].dimensions[0] << ", " << srv.request.obstacles[i].dimensions[1] << ", " << srv.request.obstacles[i].dimensions[2] << ";\n";
-      pathPublication << srv.request.obstaclesPoses[i].position.x << ", " << srv.request.obstaclesPoses[i].position.y << ", " << srv.request.obstaclesPoses[i].position.z << "];\n";
-    }
-    pathPublication << "meshX = [";
-    for(std::vector<nav_msgs::Path>::iterator it = mesh->begin(); it != mesh->end() && ros::ok(); it++)
-    {
-      pathPublication << it->poses[0].pose.position.x << ", " << it->poses[1].pose.position.x << ", " << it->poses[2].pose.position.x << ";\n";
-    }
-    pathPublication << "];\nmeshY = [";
-    for(std::vector<nav_msgs::Path>::iterator it = mesh->begin(); it != mesh->end() && ros::ok(); it++)
-    {
-      pathPublication << it->poses[0].pose.position.y << ", " << it->poses[1].pose.position.y << ", " << it->poses[2].pose.position.y << ";\n";
-    }
-    pathPublication << "];\nmeshZ = [";
-    for(std::vector<nav_msgs::Path>::iterator it = mesh->begin(); it != mesh->end() && ros::ok(); it++)
-    {
-      pathPublication << it->poses[0].pose.position.z << ", " << it->poses[1].pose.position.z << ", " << it->poses[2].pose.position.z << ";\n";
-    }
-    pathPublication << "];\n";
+    ROS_INFO("Successfully planned inspection path");srv))
   }
   else
   {
@@ -199,9 +157,6 @@ int main(int argc, char **argv)
   return 0;
 }
 
-/**
-*  \brief This function reads an ACII STL file for inspection planning
-*/
 std::vector<nav_msgs::Path> * readSTLfile(std::string name)
 {
   std::vector<nav_msgs::Path> * mesh = new std::vector<nav_msgs::Path>;
@@ -288,7 +243,6 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
   }
   free(line);
   f.close();
-  ROS_INFO("Mesh area is bounded by: [%2.2f,%2.2f]x[%2.2f,%2.2f]x[%2.2f,%2.2f]", minX,maxX,minY,maxY,minZ,maxZ);
   return mesh;
 }
 ```
