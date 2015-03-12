@@ -26,9 +26,11 @@ int main(int argc, char **argv)
   }
 
   ros::NodeHandle n;
-  ros::Publisher obstacle_pub = n.advertise<visualization_msgs::Marker>("scenario", 1);
+  ros::Publisher obstacle_pub = n.advertise<visualization_msgs::Marker>
+    ("scenario", 1);
   ros::Publisher stl_pub = n.advertise<nav_msgs::Path>("stl_mesh", 1);
-  ros::ServiceClient client = n.serviceClient<koptplanner::inspection>("inspectionPath");
+  ros::ServiceClient client = n.serviceClient<koptplanner::inspection>
+    ("inspectionPath");
 
   ros::Rate r(50.0);
   ros::Rate r2(1.0);
@@ -45,7 +47,8 @@ int main(int argc, char **argv)
 
   geometry_msgs::Pose reqPose;
 
-  /* starting pose (comment the push_back if no explicit starting pose is desired) */
+  /* starting pose (comment the push_back if no explicit starting pose
+     is desired) */
   reqPose.position.x = 300.0;
   reqPose.position.y = 300.0;
   reqPose.position.z = 200.0;
@@ -67,15 +70,18 @@ int main(int argc, char **argv)
   reqPose.orientation.w = q.w();
   srv.request.requiredPoses.push_back(reqPose);
 
-  /* parameters for the path calculation (such as may change during mission) */
+  /* parameters for the path calculation (such as may change during
+     mission) */
   srv.request.incidenceAngle = M_PI/6.0;
   srv.request.minDist = 40.0;
   srv.request.maxDist = 300.0;
   srv.request.numIterations = 20;
 
   /* read STL file and publish to rviz */
-  std::vector<nav_msgs::Path> * mesh = readSTLfile(ros::package::getPath("request")+"/meshes/regularPlanes/rPlane.stl");
-  for(std::vector<nav_msgs::Path>::iterator it = mesh->begin(); it != mesh->end() && ros::ok(); it++)
+  std::vector<nav_msgs::Path> * mesh = readSTLfile(ros::package::getPath(
+    "request")+"/meshes/regularPlanes/rPlane.stl");
+  for(std::vector<nav_msgs::Path>::iterator it = mesh->begin();
+      it != mesh->end() && ros::ok(); it++)
   {
     stl_pub.publish(*it);
     geometry_msgs::Polygon p;
@@ -175,7 +181,7 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
   f.getline(line, MaxLine);
   if(0 != strcmp(strtok(line, " "), "solid"))
   {
-    ROS_ERROR("Invalid mesh file! Make sure the file is given in ascii-format.");
+    ROS_ERROR("Invalid mesh file! Give in ascii-format.");
     ros::shutdown();
   }
   assert(line = (char *) realloc(line, MaxLine));
@@ -192,11 +198,16 @@ std::vector<nav_msgs::Path> * readSTLfile(std::string name)
         q++;
       if(line[q] == 'v')
       {
-        const double yawTrafo = 0.0;      // used to rotate the mesh before processing
-        const double scaleFactor = 1.0;   // used to scale the mesh before processing
-        const double offsetX = 0.0;       // used to offset the mesh before processing
-        const double offsetY = 0.0;       // used to offset the mesh before processing
-        const double offsetZ = 0.0;       // used to offset the mesh before processing
+        // used to rotate the mesh before processing
+        const double yawTrafo = 0.0;
+        // used to scale the mesh before processing
+        const double scaleFactor = 1.0;
+        // used to offset the mesh before processing
+        const double offsetX = 0.0;
+        // used to offset the mesh before processing
+        const double offsetY = 0.0;
+        // used to offset the mesh before processing
+        const double offsetZ = 0.0;
 
         geometry_msgs::PoseStamped vert;
         char* v = strtok(line+q," ");
