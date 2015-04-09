@@ -11,6 +11,8 @@ Two types of vehicles are supported: Rotorcraft and fixed-wing systems. For both
 
 In order to find high quality paths, specific properties are required for meshes used to represent the structures to be inspected. Size and shape of the triangles must be such, that it can be inspected from a single pose, without too strict constraints on the choice. Namely, small size and similar lengths of their sides favour flexibility of choice for the viewpoints.
 
+A good way to resample your mesh is the [ACVD](http://www.creatis.insa-lyon.fr/site/en/acvd) application for surface mesh coarsening and resampling.
+
 Contents:
 ---------------------------
 
