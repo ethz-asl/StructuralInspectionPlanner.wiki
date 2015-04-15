@@ -26,3 +26,7 @@ rosrun request bigBen
 ```
 in your shell. The planning result should be similar to this:
 ![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/BigBenRviz.png "Big Ben in rviz")
+
+The video below presents the rviz visualization of the solution of the algorithm to this problem executed in an Intel i7 2.8GHz processor:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hOfvpS33Cc0" frameborder="0" allowfullscreen></iframe>
