@@ -31,4 +31,4 @@ The video below presents the rviz visualization of the solution of the algorithm
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hOfvpS33Cc0
 " target="_blank"><img src="http://img.youtube.com/vi/hOfvpS33Cc0/0.jpg" 
-alt="Big Ben demo video" width="240" height="180" border="10" /></a>
+alt="Big Ben demo video" width="560" height="315" border="10" /></a>
