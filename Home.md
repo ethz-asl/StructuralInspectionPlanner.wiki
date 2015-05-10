@@ -24,6 +24,7 @@ Contents:
 * [Writing a Client](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Writing-a-Client)
 * [Error Description](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Error-Description)
 * [Example Results](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Example-Results)
+* [Utilities](https://github.com/ethz-asl/StructuralInspectionPlanner/wiki/Utils)
 
 References:
 ---------------------------
