@@ -1,5 +1,3 @@
-# StructuralInspectionPlanner Utilities
-
 This section contains useful utilities that help interfacing the paths computed by this toolbox with widely used autopilots or other software. It will be constantly updated.
 
 Export to PX4/Pixhawk
