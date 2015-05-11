@@ -67,7 +67,7 @@ This part contains parameters for the algorithm. Namely, vp_tol gives a toleranc
 | algorithm/ lazy_obstacle_check        | false      | false      | Yes      |                                                                                       |
 
 # Scenario Parameters
-To avoid collision, a minimal distance to obstacles is enforced when chosing viewpoints. To account for the dynamics of fixed-wing systems, this distance should at least be chosen equal to the minimal turn radius.
+To avoid collision, a minimal distance to obstacles is enforced when chosing viewpoints. To account for the dynamics of fixed-wing systems, the minimal radius is added in horizontal direction to the chosen security distance.
 
 | Parameter | Rotorcraft | Fixed-wing | Optional | Description                                    |
 |-----------|------------|------------|----------|------------------------------------------------|
