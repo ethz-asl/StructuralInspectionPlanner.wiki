@@ -16,8 +16,6 @@ The following datasets are available:
   * [Firefly Hexarotor UAV Inspection of a Trolley at the ETH Zurich LEE building](http://robotics.ethz.ch/~asl-datasets/FastIterativeInspectionPlanner/Cart_Inspection/)
   * [Firefly Hexarotor UAV Inspection of the ETH Polyterrasse](http://robotics.ethz.ch/~asl-datasets/Firefly_Polyterrasse_ReleasedDataset/)
 
-You may find all the datasets following this [link](You may find all the datasets following this)
-
 All datasets contain dense point clouds derived using the proposed autonomous inspection planner for the flight path, a camera system and the Pix4D software for post-processing of the pose-annotated images. The point clouds are saved in *.ply format and you may load them with any relevant software (e.g. MeshLab). Furthermore, for the case of the Marche-en-Famenne inspection using the AtlantikSolar UAV equipped with the Sony HDR-AS100VW camera orthophoto data along with Google Earth KML files are provided.
 
 **The employed UAVs:** 
