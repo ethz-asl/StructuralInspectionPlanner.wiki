@@ -14,6 +14,7 @@ The following datasets are available:
 
 * **Rotorcraft UAV:**
   * [Firefly Hexarotor UAV Inspection of a Trolley at the ETH Zurich LEE building](http://robotics.ethz.ch/~asl-datasets/FastIterativeInspectionPlanner/Cart_Inspection/)
+  * [Firefly Hexarotor UAV Inspection of the ETH Polyterrasse](http://robotics.ethz.ch/~asl-datasets/Firefly_Polyterrasse_ReleasedDataset/)
 
 You may find all the datasets following this [link](You may find all the datasets following this)
 
