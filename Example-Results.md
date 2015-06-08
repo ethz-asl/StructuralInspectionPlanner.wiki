@@ -10,7 +10,9 @@ The following datasets are available:
 
 * **Fixed-Wing UAV:**
   * [AtlantikSolar Inspection of the Marche-en-Famenne area using a Sony HDR-AS100VW GPS-tagged camera](http://robotics.ethz.ch/~asl-datasets/FastIterativeInspectionPlanner/Marche_en_Famenne/Sony%20HDR-AS100VW/)
-  * [AtlantikSolar Inspection of the Marche-en-Famenne area using the VI-Sensor system](Firefly Hexarotor UAV Inspection of a Trolley at the ETH Zurich LEE building)
+  * [AtlantikSolar Inspection of the Marche-en-Famenne area using the VI-Sensor system](http://robotics.ethz.ch/~asl-datasets/FastIterativeInspectionPlanner/Marche_en_Famenne/VISensor/) 
+  * [AtlantikSolar Inspection of the Rothenthrum Moor area using a Sony HDR-AS100VW GPS-tagged camera](http://robotics.ethz.ch/~asl-datasets/AtlantikSolar_Rothenthurm_RGBcamera/) 
+  * [AtlantikSolar Inspection of the Rothenthrum Moor area using the VI-Sensor system](http://robotics.ethz.ch/~asl-datasets/AtlantikSolar_Rothenthurm_GRAYSCALEcamera/) 
 
 * **Rotorcraft UAV:**
   * [Firefly Hexarotor UAV Inspection of a Trolley at the ETH Zurich LEE building](http://robotics.ethz.ch/~asl-datasets/FastIterativeInspectionPlanner/Cart_Inspection/)
