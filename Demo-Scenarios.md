@@ -1,4 +1,4 @@
-Two demo scenarios are provided in order to familiarize with the algorithm.
+Three demo scenarios are provided in order to familiarize with the algorithm.
 
 #Hoa Hakanaia
 ![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/HoaHakanaia.png "Hoa Hakanaia")
@@ -32,3 +32,17 @@ The video below presents the rviz visualization of the solution of the algorithm
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hOfvpS33Cc0
 " target="_blank"><img src="http://img.youtube.com/vi/hOfvpS33Cc0/0.jpg" 
 alt="Big Ben demo video" width="560" height="315" border="10" /></a>
+
+#Solar Power Plant Inspection
+The goal in the third scenario is, to inspect the mirror surfaces in a solar power plant that are used to concentrate the sun light. This can be very useful to find mirrors that need cleaning in order to keep up a good reflection efficiency. You can run the scenario by typing:
+
+```sh
+roslaunch koptplanner solarPlant.launch
+```
+```sh
+rosrun request solarPlant
+```
+and the result should look like this:
+
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/solarPlantRviz.png "Solar Power Plant Inspection in Rviz")
+![alt text](https://github.com/ethz-asl/StructuralInspectionPlanner/blob/master/koptplanner/doc/solarPlantFig.png "Solar Power Plant Inspection Figure")
