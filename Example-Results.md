@@ -1,6 +1,3 @@
-# Simulation studies
-To-be-updated soon
-
 # Experimental results
 The algorithm is actively used within the framework of inspection operations using both rotorcraft-type as well as fixed-wing aerial robots. More specifically, the [Firefly](http://www.asctec.de/en/) MAV platform and the [AtlantikSolar](http://www.atlantiksolar.ethz.ch/) UAV were used - both equipped with the [VI-Sensor](http://www.skybotix.com/). The platforms are shown in the image below:
 
